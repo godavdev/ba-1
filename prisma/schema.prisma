@@ -23,11 +23,8 @@ model User {
   sessions      Session[]
   accounts      Account[]
 
-  curp String
-
   @@unique([email])
   @@map("user")
-  @@unique([curp])
 }
 
 model Session {
